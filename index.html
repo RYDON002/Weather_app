@@ -11,28 +11,30 @@
   <div class="app">
 
     <div class="top-bar">
-      <div class="hamburger" id="hamburger">
+      <button type="button" class="hamburger" id="hamburger" aria-label="Toggle search and unit">
         ☰
-      </div>
+      </button>
 
       <div class="search-box" id="searchBox">
-        <input type="text" id="cityInput" placeholder="Search city..." />
+        <input type="text" id="cityInput" placeholder="Search city..." autocomplete="off" />
       </div>
+
+      <button type="button" class="unit-toggle" id="unitToggle" title="Switch °C / °F">
+        °C
+      </button>
     </div>
 
     <div class="card" id="card" style="display:none"></div>
 
     <div class="forecast-section">
-  <h3 class="forecast-title">Forecast</h3>
+      <h3 class="forecast-title">Forecast</h3>
 
-  <div class="bottom-forecast">
-    <div class="forecast-box">Mon<br>🌧️<br>51°</div>
-    <div class="forecast-box">Tue<br>⛈️<br>54°</div>
-    <div class="forecast-box">Wed<br>⛅<br>60°</div>
-  </div>
-</div>
-
-
+      <div class="bottom-forecast" id="bottomForecast">
+        <div class="forecast-box">--<br>☁️<br>--°C</div>
+        <div class="forecast-box">--<br>☁️<br>--°C</div>
+        <div class="forecast-box">--<br>☁️<br>--°C</div>
+      </div>
+    </div>
 
   </div>
 

@@ -19,29 +19,48 @@ body {
   color: #fff;
   border-radius: 30px;
   padding: 20px;
-  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
 }
 
 .top-bar {
   display: flex;
   align-items: center;
-  gap: 10px;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hamburger,
+.unit-toggle {
+  background: transparent;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
 }
 
 .hamburger {
   font-size: 24px;
-  cursor: pointer;
-  user-select: none;
+  line-height: 1;
+}
+
+.unit-toggle {
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 5px 9px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.15);
+  flex-shrink: 0;
 }
 
 .search-box {
   width: 0;
   overflow: hidden;
   transition: width 0.4s ease;
+  flex: 1;
 }
 
 .search-box.active {
-  width: 180px;
+  width: 100%;
 }
 
 .search-box input {
@@ -79,19 +98,10 @@ body {
   opacity: 0.85;
 }
 
-.bottom-forecast {
-  display: flex;
-  justify-content: space-between;
-  margin-top: 20px;
-}
-
-.forecast-box {
-  background: rgba(255,255,255,0.15);
-  padding: 10px;
-  border-radius: 15px;
-  text-align: center;
-  width: 30%;
-  font-size: 0.85rem;
+.errorDisplay {
+  font-size: 0.95rem;
+  color: #ffd1d1;
+  padding: 12px 0;
 }
 
 .forecast-section {
@@ -115,6 +125,14 @@ body {
   gap: 10px;
 }
 
+.forecast-box {
+  background: rgba(255, 255, 255, 0.15);
+  padding: 10px;
+  border-radius: 15px;
+  text-align: center;
+  width: 32%;
+  font-size: 0.85rem;
+}
 
 @media (max-width: 400px) {
   .app {
